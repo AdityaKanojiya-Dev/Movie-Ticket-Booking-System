@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# IDE
+.qodo/
+.idea/
+.vscode/
+
+# PHP cache
+*.log
+/phpqrcode/cache/*.dat
+/phpqrcode/cache/mask_*/
+
+# User guide (too large for repo)
+User guide/
